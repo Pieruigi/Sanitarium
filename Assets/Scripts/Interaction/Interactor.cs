@@ -27,6 +27,9 @@ namespace Baloon
         Collider interactionCollider;
 
         [SerializeField]
+        float interactionDistance = InteractionDistance;
+
+        [SerializeField]
         bool stopOnKeyUpOnly = false;
 
         [SerializeField]
@@ -86,7 +89,7 @@ namespace Baloon
                 LayerMask mask = LayerMask.GetMask(new string[] { "Interactable" });
 
                 
-                if (Physics.Raycast(Camera.main.transform.position, Camera.main.transform.forward, out hit, InteractionDistance, mask))
+                if (Physics.Raycast(Camera.main.transform.position, Camera.main.transform.forward, out hit, interactionDistance, mask))
                 {
                     
                     if (hit.collider == interactionCollider)

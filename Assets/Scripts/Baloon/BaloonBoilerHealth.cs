@@ -42,10 +42,10 @@ namespace Baloon
         void Update()
         {
 #if UNITY_EDITOR
-            //if (Input.GetKeyDown(KeyCode.X))
-            //{
-            //    TryTakeSingleDamage();
-            //}
+            if (Input.GetKeyDown(KeyCode.X))
+            {
+                TryTakeSingleDamage();
+            }
             //else if (Input.GetKeyDown(KeyCode.C))
             //{
             //    SingleRepair();

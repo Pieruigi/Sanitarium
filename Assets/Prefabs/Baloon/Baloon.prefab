@@ -191,6 +191,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 7091009671643311457}
+  interactionDistance: 0.75
   stopOnKeyUpOnly: 0
   mouseButton0: 1
   key: 0
@@ -1861,6 +1862,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 6549552706959636378}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0
@@ -2556,6 +2558,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 6085964549994620900}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 1
   key: 0
@@ -3744,6 +3747,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 3813182034927883170}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0
@@ -5739,6 +5743,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 5403143416001358640}
   interactionCollider: {fileID: 4845175024780628183}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0
@@ -6377,6 +6382,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 688910337925434752}
+  interactionDistance: 0.75
   stopOnKeyUpOnly: 0
   mouseButton0: 1
   key: 0
@@ -7580,6 +7586,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 4123324296635161976}
+  interactionDistance: 0.75
   stopOnKeyUpOnly: 0
   mouseButton0: 1
   key: 0
@@ -11294,6 +11301,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 3981419714953506651}
+  interactionDistance: 0.75
   stopOnKeyUpOnly: 0
   mouseButton0: 1
   key: 0
@@ -11378,6 +11386,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 7627875754494334146}
+  interactionDistance: 0.75
   stopOnKeyUpOnly: 0
   mouseButton0: 1
   key: 0
@@ -13646,6 +13655,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 6490122760477848032}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0
@@ -14741,6 +14751,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 8253755951815685248}
+  interactionDistance: 0.75
   stopOnKeyUpOnly: 0
   mouseButton0: 1
   key: 0
@@ -14980,6 +14991,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 5162243293995640634}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0
@@ -15890,6 +15902,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 5734282367605118399}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0
@@ -16369,6 +16382,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 8639350186347352725}
   interactionCollider: {fileID: 3614120515862018065}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0
@@ -17959,6 +17973,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 107171948968414028}
   interactionCollider: {fileID: 6797268658843139762}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 1
   mouseButton0: 0
   key: 0
