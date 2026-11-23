@@ -31,7 +31,10 @@ namespace Baloon
         AudioSource doorAudioSource;
 
         [SerializeField]
-        GameObject normalShelf, collapsedShelf;
+        GameObject normalShelf, collapsedShelf, normalShelfBack, collapsedShelfBack;
+
+        [SerializeField]
+        AudioSource shelfFallAudioSource;
 
         [SerializeField]
         Transform exitGate, exitDoor;
@@ -66,6 +69,7 @@ namespace Baloon
             mats[lampMaterialIndex] = lampOff;
             lampRenderer.materials = mats;
             collapsedShelf.SetActive(false);
+            collapsedShelfBack.SetActive(false);
 
 #if UNITY_EDITOR
             //_collider.enabled = true;
@@ -144,6 +148,11 @@ namespace Baloon
             _collider.enabled = false;
 
             triggered = true;
+
+            // Activate back blocks
+            collapsedShelfBack.SetActive(true);
+            normalShelfBack.SetActive(false);
+            shelfFallAudioSource.PlayDelayed(.5f);
 
             float duration = 1f;
 
