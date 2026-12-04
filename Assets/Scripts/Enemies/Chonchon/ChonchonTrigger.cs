@@ -25,6 +25,9 @@ namespace Baloon
         [SerializeField]
         AudioSource explosionAudioSource;
 
+        [SerializeField]
+        GameObject catwalkGroup, catwalkCollapsedGroup;
+
         bool spawned = false;
 
         GameObject creature;
@@ -35,6 +38,8 @@ namespace Baloon
             {
                 rock.isKinematic = true;
             }
+
+            catwalkCollapsedGroup.SetActive(false);
         }
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -79,6 +84,9 @@ namespace Baloon
 
                     creature = Instantiate(prefab, target.position, target.rotation);
                     creature.GetComponent<ChonchonController>().SetIdleTarget(idleTarget);
+
+                    catwalkGroup.SetActive(false);
+                    catwalkCollapsedGroup.SetActive(true);
                 }
             }
             else

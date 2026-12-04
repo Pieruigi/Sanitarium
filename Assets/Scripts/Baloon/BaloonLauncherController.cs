@@ -35,12 +35,16 @@ namespace Baloon
 
         BaloonLauncherButtonFx buttonFx;
 
+        BaloonSpeakerController speaker;
+
+
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
             direction = launcher.GetFirstAvailableDirection(); // Launcher has just on direction in the new gameplay
             controlPanel = FindFirstObjectByType<BaloonControlPanel>();
             buttonFx = FindFirstObjectByType<BaloonLauncherButtonFx>();
+            speaker = FindFirstObjectByType<BaloonSpeakerController>();
         }
 
         // Update is called once per frame
@@ -74,8 +78,16 @@ namespace Baloon
                     }
                     break;
             }
-            
-          
+
+
+            if (!BaloonPathManager.Instance.HasPath() && BaloonControlPanel.Instance.IsRunning)
+            {
+                speaker.ForcedByLauncher = true;
+            }
+            else
+            {
+                speaker.ForcedByLauncher = false;
+            }
 
         }
 

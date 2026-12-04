@@ -31,6 +31,19 @@ namespace Baloon
         float warningTime = 5f;
         float warningElapsed = 0;
 
+        bool forcedByLauncher = false;
+        public bool ForcedByLauncher
+        {
+            get { return forcedByLauncher; }
+            set
+            {
+                if(forcedByLauncher == value) return;
+                forcedByLauncher = value;
+                warningElapsed = 0;
+            }
+        }
+                
+
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
@@ -48,7 +61,7 @@ namespace Baloon
 
         private void LateUpdate()
         {
-            if (BaloonPathManager.Instance.HasPath() && BaloonControlPanel.Instance.IsRunning)
+            if ((BaloonPathManager.Instance.HasPath()||ForcedByLauncher) && BaloonControlPanel.Instance.IsRunning)
             {
                 if(AltitudeManager.Instance.GetCurrentRange() == AltitudeRange.Red)// || AltitudeManager.Instance.GetCurrentRange() == AltitudeRange.Yellow)
                 {
@@ -120,6 +133,8 @@ namespace Baloon
 
         private void HandleOnPathCleared()
         {
+            ForcedByLauncher = false;
+
             // Get the current launcher
             var launcher = FindObjectsByType<BaloonLauncherController>(FindObjectsSortMode.None).ToList().Find(l => l.Inside);
 
