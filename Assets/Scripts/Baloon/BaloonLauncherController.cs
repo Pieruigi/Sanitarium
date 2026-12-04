@@ -54,7 +54,8 @@ namespace Baloon
             switch (altitudeRange)
             {
                 case AltitudeRange.Green:
-                    if(!launching)
+                case AltitudeRange.Yellow:
+                    if (!launching)
                     {
                         launching = true;
                     

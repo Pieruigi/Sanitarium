@@ -186,7 +186,7 @@ namespace StarterAssets
             bloodUI.SetActive(false);
 
 #if UNITY_EDITOR
-			//transform.position = new Vector3(340, 65, 405);
+			//transform.position = new Vector3(640, 10, 1005);
 #endif
         }
 

@@ -78,12 +78,12 @@ namespace Baloon
                 switch (range)
                 {
                     case AltitudeRange.Green:
-                        if (Random.Range(0, 49) == 0) // new: 1/14; old: 1/6 heavy wind
+                        if (Random.Range(0, 49) == -1) // new: 1/14; old: 1/6 heavy wind
                             heavy = true;
                         
                         break;
                     case AltitudeRange.Yellow:
-                        if(Random.Range(0, 7) == 0) // new: 1/7; old: 1/3 heavy wind
+                        if(Random.Range(0, 7) == -1) // new: 1/7; old: 1/3 heavy wind
                             heavy = true;
                         
                         break;

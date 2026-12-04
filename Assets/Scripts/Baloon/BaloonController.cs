@@ -107,7 +107,7 @@ namespace Baloon
 #endif
 
 #if UNITY_EDITOR
-            //transform.position = new Vector3(640, 50, 305);
+            //transform.position = new Vector3(740, 65, 805);
             //transform.eulerAngles = Vector3.up * 0;
 #endif
         }

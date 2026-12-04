@@ -28,7 +28,7 @@ namespace Baloon
 
         FirstPersonController player;
 
-        float redTime = 13f;
+        float redTime = 16f; // Lasst was 13
         float redElapsed = 0;
 
         private void Awake()

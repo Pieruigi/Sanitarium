@@ -50,7 +50,7 @@ namespace Baloon
         {
             if (BaloonPathManager.Instance.HasPath() && BaloonControlPanel.Instance.IsRunning)
             {
-                if(AltitudeManager.Instance.GetCurrentRange() == AltitudeRange.Red || AltitudeManager.Instance.GetCurrentRange() == AltitudeRange.Yellow)
+                if(AltitudeManager.Instance.GetCurrentRange() == AltitudeRange.Red)// || AltitudeManager.Instance.GetCurrentRange() == AltitudeRange.Yellow)
                 {
                     warningElapsed += Time.deltaTime;
                     if(warningElapsed > warningTime)
