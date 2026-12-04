@@ -14,6 +14,9 @@ namespace Baloon.UI
         [SerializeField]
         GameObject textRoot;
 
+        [SerializeField]
+        AltitudeAlertUI altitudeAlertUI;
+
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
@@ -56,6 +59,8 @@ namespace Baloon.UI
 
             IEnumerator DoShow(bool ready)
             {
+                altitudeAlertUI.Hide();
+
                 // Set the right key
                 string key = ready ? "launch_ready" : "launch_aborted";
                 textField.GetComponent<LocalizeStringEvent>().StringReference.TableEntryReference = key;

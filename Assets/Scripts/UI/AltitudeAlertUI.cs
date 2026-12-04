@@ -86,5 +86,13 @@ namespace Baloon.UI
 
             
         }
+
+        public void Hide()
+        {
+            StopAllCoroutines();
+
+            // Hide subtitle
+            textRoot.SetActive(false);
+        }
     }
 }

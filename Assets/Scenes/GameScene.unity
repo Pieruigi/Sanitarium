@@ -3122339,6 +3122339,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.UI.LaunchReadyOrAbortedUI
   textField: {fileID: 1686347106}
   textRoot: {fileID: 1686347102}
+  altitudeAlertUI: {fileID: 531386102}
 --- !u!114 &1917067472
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3422542,7 +3422543,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 35.75
+  m_fontSize: 34.2
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
