@@ -39,7 +39,7 @@ namespace Baloon
             {
                 if(forcedByLauncher == value) return;
                 forcedByLauncher = value;
-                warningElapsed = 0;
+                warningElapsed = forcedByLauncher ? -5 : 0;
             }
         }
                 
