@@ -143169,6 +143169,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Baloon.Interactor
   activationTrigger: {fileID: 837044841607960758}
   interactionCollider: {fileID: 5832315222912541210}
+  interactionDistance: 1.5
   stopOnKeyUpOnly: 0
   mouseButton0: 0
   key: 0

@@ -99,7 +99,7 @@ namespace Baloon
             var currentAltitude = BaloonController.Instance.Altitude;
             var middleAltitude = (maxAltitude + minAltitude) / 2f;
             var range = (maxAltitude - minAltitude);
-            var greenAmount = range * .6f; // old: 0.5f
+            var greenAmount = range * .4f; // old: 0.5f
             var greenMax = middleAltitude + greenAmount / 2f;
             var greenMin = middleAltitude - greenAmount / 2f;
 
